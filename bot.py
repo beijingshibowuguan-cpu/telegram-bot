@@ -4,7 +4,7 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
 # ================== 配置区域 ==================
-TELEGRAM_TOKEN = "8955004094:AAGIk1DCeNEEZ1uwGX8lAXyKLfKlGUM4XKo"
+TELEGRAM_TOKEN = "8955004094:AAGwMP2p4CqNfffVgZ4eSyDN_EoqpMwr9F8"
 RUNNINGHUB_API_KEY = "14874544e4ff4612b8444a956f2fa0c8"
 WORKFLOW_ID = "2135041960742645761"
 
